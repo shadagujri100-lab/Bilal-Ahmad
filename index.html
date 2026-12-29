@@ -3,204 +3,210 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bizora | Websites That Grow Businesses</title>
-<meta name="description" content="Bizora creates modern, beautiful and mobile-friendly websites for businesses.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PakUtility - Free Pakistan Tools</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#080e1c;color:#fff;line-height:1.6}
-a{text-decoration:none;color:inherit}
-header{display:flex;justify-content:space-between;align-items:center;padding:22px 8%;position:sticky;top:0;background:#080e1cee;backdrop-filter:blur(12px);z-index:10;border-bottom:1px solid #ffffff12}
-.logo{font-size:27px;font-weight:900;letter-spacing:2px}
-.logo span{color:#55a5ff}
-nav{display:flex;gap:25px;align-items:center}
-nav a{color:#bdc8db;font-size:14px}
-nav a:hover{color:#62adff}
-.btn{display:inline-block;background:#3288f5;color:white;padding:13px 23px;border-radius:9px;font-weight:bold;transition:.2s}
-.btn:hover{background:#1766ce;transform:translateY(-2px)}
-.hero{min-height:620px;padding:110px 8% 90px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#173c71 0%,#080e1c 65%)}
-.tag{display:inline-block;border:1px solid #337edc;color:#83baff;padding:7px 15px;border-radius:30px;font-size:12px;margin-bottom:25px}
-.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.1;max-width:900px;margin:auto}
-.blue{color:#5da9ff}
-.hero p{color:#aab8ce;max-width:600px;margin:23px auto 30px;font-size:17px}
-.actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.secondary{border:1px solid #425574;padding:13px 23px;border-radius:9px;color:white}
-.section{padding:85px 8%}
-.section-title{text-align:center;font-size:36px;margin-bottom:12px}
-.section-desc{text-align:center;color:#9caec7;margin:0 auto 45px;max-width:600px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:#111d31;border:1px solid #243751;padding:28px;border-radius:16px;transition:.25s}
-.card:hover{transform:translateY(-6px);border-color:#3989ed}
-.icon{font-size:34px;margin-bottom:14px}
-.card h3{font-size:20px;margin-bottom:10px}
-.card p{color:#9eafc8;font-size:14px}
-#work{background:#0c1425}
-.project{background:linear-gradient(135deg,#163e72,#14233d);padding:28px;border-radius:15px;min-height:190px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid #29456a}
-.project:nth-child(2){background:linear-gradient(135deg,#633b66,#241d3b)}
-.project:nth-child(3){background:linear-gradient(135deg,#1d635c,#132d3b)}
-.project strong{font-size:23px}
-.project span{color:#d0ddf0;font-size:13px}
-.pricing{border:1px solid #29415e;background:#101c30;padding:30px;border-radius:16px}
-.pricing.featured{border-color:#4d9bff}
-.price{font-size:35px;font-weight:900;margin:15px 0}
-.pricing ul{list-style:none;color:#b5c4d9;margin:20px 0}
-.pricing li{margin:10px 0}
-.pricing li:before{content:"✓ ";color:#65adff}
-.note{text-align:center;color:#8498b6;font-size:12px;margin-top:20px}
-.contact{background:linear-gradient(135deg,#15396a,#10223d);text-align:center;border-radius:20px;padding:55px 25px}
-.contact p{color:#d0dced;margin:15px auto 25px;max-width:570px}
-footer{padding:30px 8%;text-align:center;color:#8193ac;border-top:1px solid #ffffff15;font-size:13px}
-@media(max-width:750px){
- header{padding:17px 5%;flex-wrap:wrap;gap:15px}
- nav{gap:13px;flex-wrap:wrap}
- nav a{font-size:12px}
- .grid{grid-template-columns:1fr}
- .section{padding:65px 6%}
- .hero{padding:85px 6%}
- .section-title{font-size:29px}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f1f8f4;
+  color: #173b2d;
+}
+
+header {
+  background: #087443;
+  color: white;
+  padding: 28px 16px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+header p {
+  margin: 8px 0 0;
+}
+
+main {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px #0001;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 7px 0;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+}
+
+button {
+  background: #087443;
+  color: white;
+  border: 0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.result {
+  font-weight: bold;
+  margin-top: 10px;
+  min-height: 22px;
+}
+
+footer {
+  text-align: center;
+  padding: 24px;
+  color: #557;
 }
 </style>
 </head>
+
 <body>
 
 <header>
- <a class="logo" href="#">BIZ<span>ORA</span></a>
- <nav>
-  <a href="#home">Home</a>
-  <a href="#services">Services</a>
-  <a href="#work">Our Work</a>
-  <a href="#pricing">Pricing</a>
-  <a href="#contact">Contact</a>
- </nav>
+  <h1>PakUtility 🇵🇰</h1>
+  <p>Free, simple everyday calculators for Pakistan</p>
 </header>
 
-<section class="hero" id="home">
- <div class="tag">✦ YOUR DIGITAL GROWTH PARTNER</div>
- <h1>Your Business Deserves a <span class="blue">Beautiful Website.</span></h1>
- <p>We help small businesses build a powerful online presence with modern, professional and mobile-friendly websites.</p>
- <div class="actions">
-  <a class="btn" href="#contact">Get Your Website →</a>
-  <a class="secondary" href="#services">Explore Services</a>
- </div>
+<main>
+<div class="grid">
+
+<section class="card">
+<h2>Percentage Calculator</h2>
+<label>What percent?</label>
+<input id="p" type="number" placeholder="e.g. 20">
+
+<label>Of which number?</label>
+<input id="n" type="number" placeholder="e.g. 500">
+
+<button onclick="out('r1',(Number(p.value)/100)*Number(n.value))">
+Calculate
+</button>
+
+<div class="result" id="r1"></div>
 </section>
 
-<section class="section" id="services">
- <h2 class="section-title">What We Can Build</h2>
- <p class="section-desc">Everything your business needs to make a great first impression online.</p>
- <div class="grid">
-  <div class="card">
-   <div class="icon">🍔</div>
-   <h3>Restaurant Websites</h3>
-   <p>Beautiful restaurant pages with menus, opening information and contact details.</p>
-  </div>
-  <div class="card">
-   <div class="icon">👕</div>
-   <h3>Clothing Stores</h3>
-   <p>Stylish websites to showcase collections, products and your brand.</p>
-  </div>
-  <div class="card">
-   <div class="icon">🏪</div>
-   <h3>Business Websites</h3>
-   <p>Professional websites that explain your services and help customers reach you.</p>
-  </div>
-  <div class="card">
-   <div class="icon">🍽️</div>
-   <h3>Product Catalogs</h3>
-   <p>Organized product showcases for crockery, furniture and other businesses.</p>
-  </div>
-  <div class="card">
-   <div class="icon">📱</div>
-   <h3>Mobile-Friendly Design</h3>
-   <p>Websites designed to work on phones, tablets and computers.</p>
-  </div>
-  <div class="card">
-   <div class="icon">✨</div>
-   <h3>Custom Designs</h3>
-   <p>Unique layouts and colors that help your business stand out.</p>
-  </div>
- </div>
+<section class="card">
+<h2>Exam Marks Calculator</h2>
+<label>Marks obtained</label>
+<input id="m" type="number">
+
+<label>Total marks</label>
+<input id="t" type="number">
+
+<button onclick="out('r2',t.value>0?(m.value/t.value*100).toFixed(2)+'%':'Enter total marks')">
+Calculate
+</button>
+
+<div class="result" id="r2"></div>
 </section>
 
-<section class="section" id="work">
- <h2 class="section-title">Our Sample Projects</h2>
- <p class="section-desc">Explore some example website concepts created for different industries.</p>
- <div class="grid">
-  <div class="project">
-   <span>DEMO PROJECT · RESTAURANT</span>
-   <strong>Urban Bites</strong>
-   <span>Modern food and restaurant website concept.</span>
-  </div>
-  <div class="project">
-   <span>DEMO PROJECT · FASHION</span>
-   <strong>Mode Studio</strong>
-   <span>Elegant fashion store website concept.</span>
-  </div>
-  <div class="project">
-   <span>DEMO PROJECT · HOME & LIVING</span>
-   <strong>Casa Living</strong>
-   <span>Premium home and crockery website concept.</span>
-  </div>
- </div>
- <p class="note">These are sample concepts, not completed customer projects.</p>
+<section class="card">
+<h2>Discount Calculator</h2>
+<label>Original price (Rs.)</label>
+<input id="price" type="number">
+
+<label>Discount (%)</label>
+<input id="disc" type="number">
+
+<button onclick="out('r3','Pay Rs. '+(price.value*(1-disc.value/100)).toFixed(2))">
+Calculate
+</button>
+
+<div class="result" id="r3"></div>
 </section>
 
-<section class="section" id="pricing">
- <h2 class="section-title">Simple Starting Packages</h2>
- <p class="section-desc">Example introductory prices. Final quotes depend on the project requirements.</p>
- <div class="grid">
-  <div class="pricing">
-   <h3>Starter</h3>
-   <div class="price">$25</div>
-   <ul>
-    <li>One-page website</li>
-    <li>Mobile-friendly layout</li>
-    <li>Business information</li>
-    <li>Contact section</li>
-   </ul>
-   <a class="secondary" href="#contact">Ask About Starter</a>
-  </div>
-  <div class="pricing featured">
-   <h3>Professional</h3>
-   <div class="price">$50</div>
-   <ul>
-    <li>Up to 4 sections or pages</li>
-    <li>Custom colors and design</li>
-    <li>Mobile-friendly layout</li>
-    <li>Contact buttons</li>
-   </ul>
-   <a class="btn" href="#contact">Ask About Professional</a>
-  </div>
-  <div class="pricing">
-   <h3>Advanced</h3>
-   <div class="price">$100</div>
-   <ul>
-    <li>Custom multi-page design</li>
-    <li>Product showcase</li>
-    <li>Extra website features</li>
-    <li>More customization</li>
-   </ul>
-   <a class="secondary" href="#contact">Ask About Advanced</a>
-  </div>
- </div>
- <p class="note">Prices are examples, not confirmed offers. Domain names, paid hosting and advanced features may cost extra.</p>
+<section class="card">
+<h2>Salary Take-home</h2>
+<label>Monthly salary (Rs.)</label>
+<input id="sal" type="number">
+
+<label>Deductions (Rs.)</label>
+<input id="ded" type="number">
+
+<button onclick="out('r4','Take-home: Rs. '+(sal.value-ded.value).toFixed(2))">
+Calculate
+</button>
+
+<div class="result" id="r4"></div>
 </section>
 
-<section class="section" id="contact">
- <div class="contact">
-  <h2 class="section-title">Ready to Grow Your Business?</h2>
-  <p>Tell us about your business and the website you need. Let's discuss a design that works for you.</p>
-  <a class="btn" href="mailto:YOUR_EMAIL@example.com?subject=Website%20Enquiry">Contact Bizora →</a>
-  <p style="font-size:12px;margin-bottom:0">Replace the example email address with your business email before publishing.</p>
- </div>
+<section class="card">
+<h2>Currency Converter</h2>
+<label>Amount in PKR</label>
+<input id="amt" type="number">
+
+<label>Exchange rate</label>
+<input id="rate" type="number" placeholder="Enter current rate">
+
+<button onclick="out('r5',rate.value>0?(amt.value/rate.value).toFixed(2)+' foreign units':'Enter a valid rate')">
+Convert
+</button>
+
+<div class="result" id="r5"></div>
 </section>
+
+<section class="card">
+<h2>Electricity Estimate</h2>
+<label>Units used (kWh)</label>
+<input id="units" type="number">
+
+<label>Price per unit (Rs.)</label>
+<input id="unitrate" type="number">
+
+<label>Extra charges (Rs.)</label>
+<input id="extra" type="number" value="0">
+
+<button onclick="out('r6','Estimated bill: Rs. '+(units.value*unitrate.value+extra.value*1).toFixed(2))">
+Estimate
+</button>
+
+<div class="result" id="r6"></div>
+</section>
+
+</div>
+</main>
 
 <footer>
- <div class="logo">BIZ<span>ORA</span></div>
- <p>Making the digital world simpler for businesses.</p>
- <p style="margin-top:12px">© 2026 Bizora. All rights reserved.</p>
+PakUtility • Free tools • Estimates may not reflect official rates or bills.
 </footer>
+
+<script>
+function out(id, val) {
+  document.getElementById(id).textContent = val;
+}
+</script>
 
 </body>
 </html>
+
 
